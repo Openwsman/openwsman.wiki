@@ -17,5 +17,7 @@ href="mailto:kkaempf@suse.com">Klaus Kaempf</a> from
 * [[Installation]]
 * [[Configuration and Running Openwsman]]
 * [[Openwsman Command-Line Client]]
+* [[Openwsman client API]]
+* [[Openwsman client bindings]]
 * [[Using WS-Eventing]]
 * [[Appendices]]
