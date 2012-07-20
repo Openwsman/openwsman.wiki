@@ -14,40 +14,43 @@ available for most any operating system.
 
 ## GIT Access
 
-This project's Sourceforge.net GIT repository can be checked
+This projects GIT repository on github.com can be checked
 out through GIT with the following instruction set:
 
-    git clone git://openwsman.git.sourceforge.net/gitroot/openwsman/openwsman
-
-Information about accessing this GIT repository may be found
-[[here|http://sourceforge.net/scm/?type=git&group_id=151841]]
+    git clone git://github.com/Openwsman/openwsman.git
 
 
-## Browse the Subversion Tree
+## Browse the GIT Tree
 
-Though Subversion repositories are most commonly accessed using a
-special piece of software called a Subversion client, we also provide
-a web-based interface to view Subversion repositories. Browsing the
-Subversion tree gives you a great view into the current status of this
-project's code. You may also view the complete history of any file in
+You can also use the web-based interface to view the source code. Githubs superb web UI gives you a great view into the current status of this project's code. You may also view the complete history of any file in
 the repository.
 
-[[Browse GIT Repository|http://openwsman.git.sourceforge.net/git/gitweb.cgi?p#openwsman/openwsman;a#tree]]
+[[Browse GIT Repository|https://github.com/Openwsman/openwsman]]
 
-After checking out the project from GIT run
+## Building from source
 
-    ./bootstrap
-in the Top directory and follow that by running
+You can either build 'bleeding edge' code from a git clone (see above) or use one of the [[tagged releases| https://github.com/Openwsman/openwsman/tags]] by downloading and unpacking [[the respective .zip or .tar.gz|https://github.com/Openwsman/openwsman/tags]]
 
-    ./configure <options>.
-If you download a packaged version (a compressed tar), then there is
-no need to run ./autoconfiscate and you will be able to run the
-configuration script directly.
+You need [[CMake|http://www.kitware.org/cmake]] to set up the build environment. CMake is part of all major Linux distributions or you can [[download pre-built binaries|http://cmake.org/cmake/resources/software.html]]
 
-## Installation
+CMake has the nice property of building in a separate tree from the source. Just follow these steps:
 
-After all packages are installed, compile the source and install (make
-and then make install).
+    > cd <openwsman-source-directory>
+    > mkdir build
+    > cd build
+    > cmake -DCMAKE_INSTALL_PREFIX=/usr ..
+    > make
+    > sudo make install
+
+## Building with GNU autotools (deprecated!)
+
+Creating the build environment with GNU autotools and 'configure' is deprecated and not actively maintained.
+If you want to build from source and cmake is not available for your operating system, this alternative build method is still available.
+
+    > sh autoconfiscate.sh
+    > ./configure --prefix=/usr
+    > make
+    > sudo make install
 
 To be able to put the configuration files under `/etc/openwsman`, run
 the configure script with the `--sysconfdir` option using the value
