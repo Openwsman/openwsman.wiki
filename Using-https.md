@@ -1,4 +1,4 @@
-# Using https/SSL with openwsmand
+# Using https with openwsmand
 
 In order to have openwsmand accept secure connections, one has to
 
