@@ -9,7 +9,7 @@ requirements that exposes a set of operations focused on and covers
 all system management aspects.
 
 The openwsman project is maintained by <a
-href="mailto:kkaempf@suse.com">Klaus Kaempf</a> from
+href="mailto:kkaempf@suse.com">Klaus K&auml;mpf</a> from
 [[SUSE|http://www.suse.com]]. Openwsman was originally started by [[Intel's|http://www.intel.com]]
 [[Open-Source Technology Center|http://oss.intel.com]].
 
