@@ -1,9 +1,8 @@
-= WinRM over OpenWSMAN Setup
+# WinRM over OpenWSMAN Setup
 
-Windows Remote Management is one component of Windows Hardware
-Management features that manage server hardware locally and remotely.
+Windows Remote Management is one component of Windows Hardware Management features that manage server hardware locally and remotely.
 
-== WinRM Client Configuration
+## WinRM Client Configuration
 
 * Install Microsoft Windows Vista, Windows 7 or higher.
 * Activate “Command Prompt” window with “Administrator privilege.”
@@ -11,43 +10,42 @@ Management features that manage server hardware locally and remotely.
 * Right-click on Command Prompt
 * Click on Run as administrator
 * Press Continue button.
-* Run the following “winrm” commands in the command prompt window to
-change the default settings:
-  winrm set winrm/config/client/auth @{Basic="true"} 
+* Run the following “winrm” commands in the command prompt window to change the default settings:
+<pre>
+    winrm set winrm/config/client/auth @{Basic="true"}
 
-  winrm set winrm/config/client  @{AllowUnencrypted="true"}
+    winrm set winrm/config/client @{AllowUnencrypted="true"}
 
-  winrm set winrm/config/client  @{TrustedHosts="192.168.1.100"} 
+    winrm set winrm/config/client @{TrustedHosts="192.168.1.100"} 
+</pre>
 
-Note: Replace the 192.168.1.100 with the host address of the server
-hosting the target OpenWSMAN service.
+Note: Replace the 192.168.1.100 with the host address of the server hosting the target OpenWSMAN service.
 
-== WinRM Service Configuration
+## WinRM Service Configuration
 
-* Run the following “winrm” commands in the command prompt window to
-enable WinRM firewall exception:
-  winrm quickconfig
+* Run the following “winrm” commands in the command prompt window to enable WinRM firewall exception:
+<pre>
+    winrm quickconfig
+</pre>
 
-* Additionaly, security needs to be untightened bu enabling Basic
-Authentication and enabling encypred communication (required for
-testing only):
-  winrm set winrm/config/service/auth @{Basic="true"} 
+* Additionaly, security needs to be untightened bu enabling Basic Authentication and enabling encypred communication (required for testing only):
+<pre>
+    winrm set winrm/config/service/auth @{Basic="true"} 
 
-  winrm set winrm/config/service  @{AllowUnencrypted="true"}
+    winrm set winrm/config/service  @{AllowUnencrypted="true"}
+</pre>
 
+## WinRM over Openwsman Test
 
-== WinRM over Openwsman Test
+Verify the OpenWSMAN service is running on the target server. Run the following “winrm command” to test the connection:
+<pre>
+winrm enumerate http://schemas.dmtf.org/wbem/wscim/1/cim-schema/2/CIM_ComputerSystem -username:wsman -password:secret -r:143.166.157.213:8889/wsman -auth:basic
+</pre>
 
-Verify the OpenWSMAN service is running on the target server. Run the
-following “winrm command” to test the connection:
-
-  winrm enumerate
-http://schemas.dmtf.org/wbem/wscim/1/cim-schema/2/CIM_ComputerSystem
--username:wsman -password:secret -r:143.166.157.213:8889/wsman
--auth:basic
+(Replace -username, -password, and IP address with appropriate values for your setup)
 
 Output should look something like:
-
+<pre>
   CIM_ComputerSystem
   Name = ZPB9K34
   CreationClassName = CIM_ComputerSystem
@@ -68,3 +66,4 @@ Output should look something like:
   Caption = null
   Description
   ElementName = server1.domain.com
+</pre>
