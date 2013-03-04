@@ -21,6 +21,12 @@ Windows Remote Management is one component of Windows Hardware Management featur
 
 Note: Replace the 192.168.1.100 with the host address of the server hosting the target OpenWSMAN service.
 
+**Attn** the above winrm commands will fail in Windows Server 2012 (with PowerShell2), you need to put the @{...} in single quotes like
+<pre>
+    winrm set winrm/config/client/auth '@{Basic="true"}'
+</pre>
+(see [here](http://social.technet.microsoft.com/Forums/hu/winserverpowershell/thread/977381ef-dc7a-4e4a-8457-323ed4c32639) for a discussion)
+
 ## WinRM Service Configuration
 
 * Run the following “winrm” commands in the command prompt window to enable WinRM firewall exception:
@@ -34,6 +40,12 @@ Note: Replace the 192.168.1.100 with the host address of the server hosting the 
 
     winrm set winrm/config/service  @{AllowUnencrypted="true"}
 </pre>
+
+**Attn** the above winrm commands will fail in Windows Server 2012 (with PowerShell2), you need to put the @{...} in single quotes like
+<pre>
+    winrm set winrm/config/service/auth '@{Basic="true"}'
+</pre>
+(see [here](http://social.technet.microsoft.com/Forums/hu/winserverpowershell/thread/977381ef-dc7a-4e4a-8457-323ed4c32639) for a discussion)
 
 ## WinRM over Openwsman Test
 
