@@ -79,3 +79,9 @@ Output should look something like:
   Description
   ElementName = server1.domain.com
 </pre>
+
+## WinRM debugging
+
+See [Collecting WinRM Traces](http://blogs.msdn.com/b/wmi/archive/2010/03/16/collecting-winrm-traces.aspx) blog entry at the [Windows Management Infrastructure Blog](http://blogs.msdn.com/b/wmi/)
+
+Beware - the WPP trace is *binary* :-/
