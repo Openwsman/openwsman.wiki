@@ -86,7 +86,8 @@ Output should look something like:
 
 Tools available on Windows to debug WinRM requests
 
-* wbemtest (Windows Management Instrumentation Tester, aka wbem browser)
+* <tt>wbemtest</tt> (Windows Management Instrumentation Tester, aka wbem browser)
+* <tt>wmimgmt</tt> (Windows Management Instrumentation service config)
 
 
 ### Permissions
