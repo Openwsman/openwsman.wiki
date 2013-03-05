@@ -80,7 +80,13 @@ Output should look something like:
   ElementName = server1.domain.com
 </pre>
 
-## WinRM debugging
+## Troubleshooting
+
+### Permissions
+
+Follow [this guideline](http://support.microsoft.com/kb/969965) to check for correct permissions.
+
+### WinRM debugging
 
 See [Collecting WinRM Traces](http://blogs.msdn.com/b/wmi/archive/2010/03/16/collecting-winrm-traces.aspx) blog entry at the [Windows Management Infrastructure Blog](http://blogs.msdn.com/b/wmi/)
 
