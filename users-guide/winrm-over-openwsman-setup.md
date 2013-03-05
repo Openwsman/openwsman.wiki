@@ -82,6 +82,13 @@ Output should look something like:
 
 ## Troubleshooting
 
+### Tools
+
+Tools available on Windows to debug WinRM requests
+
+* wbemtest (Windows Management Instrumentation Tester, aka wbem browser)
+
+
 ### Permissions
 
 Follow [this guideline](http://support.microsoft.com/kb/969965) to check for correct permissions.
