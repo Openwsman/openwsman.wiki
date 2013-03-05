@@ -88,6 +88,18 @@ Follow [this guideline](http://support.microsoft.com/kb/969965) to check for cor
 
 If only 'identify' works for you but you cannot access other CIM namespaces via WinRM, then you need to adapt the security settings of *WMI Control Properties*. Follow step 3 in the resolution section of [this guideline](http://support.microsoft.com/kb/969965)
 
+### Logging
+
+#### Windows Server 2012
+
+Run *Server Manager*, choose *Event Viewer* from the *Tools* menu.
+
+Inside 'Event Viewer', choose *Applications and Services Logs* from the left tree pane. Navigate to *Microsoft*, *Windows*
+
+There is *Windows Remote Management* logging if the WinRM service is operational at all.
+
+*WMI Activity* gives you a more detailed log about the actual WinRM requests.
+
 ### WinRM debugging
 
 See [Collecting WinRM Traces](http://blogs.msdn.com/b/wmi/archive/2010/03/16/collecting-winrm-traces.aspx) blog entry at the [Windows Management Infrastructure Blog](http://blogs.msdn.com/b/wmi/)
