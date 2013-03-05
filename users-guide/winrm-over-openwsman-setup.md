@@ -86,6 +86,8 @@ Output should look something like:
 
 Follow [this guideline](http://support.microsoft.com/kb/969965) to check for correct permissions.
 
+If only 'identify' works for you but you cannot access other CIM namespaces via WinRM, then you need to adapt the security settings of *WMI Control Properties*. Follow step 3 in the resolution section of [this guideline](http://support.microsoft.com/kb/969965)
+
 ### WinRM debugging
 
 See [Collecting WinRM Traces](http://blogs.msdn.com/b/wmi/archive/2010/03/16/collecting-winrm-traces.aspx) blog entry at the [Windows Management Infrastructure Blog](http://blogs.msdn.com/b/wmi/)
