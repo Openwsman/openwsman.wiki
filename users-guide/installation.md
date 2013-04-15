@@ -5,7 +5,7 @@ released on sourceforge. Some distributions already include or plan to
 include openwsman as a package where you would use the package
 installation manager to install openwsman and its depenedencies.
 
-* [[Requirements]]
+* [[Build-Requirements]]
 * [[CIMOM Requirements and Configuration|]]
 * [[Installation of Openwsman from Source|]]
 * [[Openwsman Installation using RPM Packages|]]
