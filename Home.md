@@ -14,7 +14,7 @@ href="mailto:kkaempf@suse.com">Klaus K&auml;mpf</a> from
 [[Open-Source Technology Center|http://oss.intel.com]].
 
 * [[Introduction]]
-* [[Installing RPM packages]]
+* [[Pre-built RPM packages]]
 * [[Installation]]
 * [[Configuration and Running Openwsman]]
 * [[Openwsman Command-Line Client]]
