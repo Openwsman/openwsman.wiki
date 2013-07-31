@@ -1,6 +1,6 @@
 ## Installing from RPM packages
 
-The [OpenSUSE][http://www.opensuse.org] [build service][https://build.opensuse.org] provides pre-built RPM binaries of Openwsman for various Linux distributions.
+The [OpenSUSE](http://www.opensuse.org) [build service](https://build.opensuse.org) provides pre-built RPM binaries of Openwsman for various Linux distributions.
 
 <table>
 <tr><td>libwsman1</td><td>Library providing 'C' language client API
@@ -45,40 +45,96 @@ requests, forwarding them to a local CIMOM.</td></tr>
   <td><a href="http://download.opensuse.org/repositories/Openwsman/openSUSE_12.2/i586/wsmancli-2.3.0-41.3.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/openSUSE_12.2/x86_64/wsmancli-2.3.0-41.3.x86_64.rpm">x86_64</a></td>
   <td><a href="http://download.opensuse.org/repositories/Openwsman/openSUSE_12.2/i586/wseventsink-0.0.3-4.1.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/openSUSE_12.2/x86_64/wseventsink-0.0.3-4.1.x86_64.rpm">x86_64</a></td></th>
 </tr>
+<tr><td colspan="9"><a href="http://download.opensuse.org/repositories/Openwsman/openSUSE_12.2">openSUSE 12.2</a></td></tr>
+<tr>
+  <td>
+  <td><a href="http://download.opensuse.org/repositories/Openwsman/openSUSE_12.3/i586/libwsman1-2.3.7-88.5.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/openSUSE_12.3/x86_64/libwsman1-2.3.7-88.5.x86_64.rpm">x86_64</a></td>
+  <td><a href="http://download.opensuse.org/repositories/Openwsman/openSUSE_12.3/i586/libwsman-devel-2.3.7-88.5.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/openSUSE_12.3/x86_64/libwsman-devel-2.3.7-88.5.x86_64.rpm">x86_64</a></td>
+  <td><a href="http://download.opensuse.org/repositories/Openwsman/openSUSE_12.3/i586/openwsman-server-2.3.7-88.5.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/openSUSE_12.3/x86_64/openwsman-server-2.3.7-88.5.x86_64.rpm">x86_64</a></td>
+  <td><a href="http://download.opensuse.org/repositories/Openwsman/openSUSE_12.3/i586/openwsman-ruby-2.3.7-88.5.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/openSUSE_12.3/x86_64/openwsman-ruby-2.3.7-88.5.x86_64.rpm">x86_64</a></td>
+  <td><a href="http://download.opensuse.org/repositories/Openwsman/openSUSE_12.3/i586/openwsman-perl-2.3.7-88.5.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/openSUSE_12.3/x86_64/openwsman-perl-2.3.7-88.5.x86_64.rpm">x86_64</a></td>
+  <td><a href="http://download.opensuse.org/repositories/Openwsman/openSUSE_12.3/i586/openwsman-python-2.3.7-88.5.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/openSUSE_12.3/x86_64/openwsman-python-2.3.7-88.5.x86_64.rpm">x86_64</a></td>
+  <td><a href="http://download.opensuse.org/repositories/Openwsman/openSUSE_12.3/i586/openwsman-java-2.3.7-88.5.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/openSUSE_12.3/x86_64/openwsman-java-2.3.7-88.5.x86_64.rpm">x86_64</a></td>
+  <td><a href="http://download.opensuse.org/repositories/Openwsman/openSUSE_12.3/i586/wsmancli-2.3.0-41.3.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/openSUSE_12.3/x86_64/wsmancli-2.3.0-41.3.x86_64.rpm">x86_64</a></td>
+  <td><a href="http://download.opensuse.org/repositories/Openwsman/openSUSE_12.3/i586/wseventsink-0.0.3-4.1.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/openSUSE_12.3/x86_64/wseventsink-0.0.3-4.1.x86_64.rpm">x86_64</a></td></th>
+</tr>
+<tr><td colspan="9"><a href="http://download.opensuse.org/repositories/Openwsman/SLE_11_SP2">SUSE Linux Enterprise Server (SLES) 11</a></td></tr>
+<tr>
+  <td>
+  <td><a href="http://download.opensuse.org/repositories/Openwsman/SLE_11_SP2/i586/libwsman1-2.3.7-88.5.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/SLE_11_SP2/x86_64/libwsman1-2.3.7-88.5.x86_64.rpm">x86_64</a></td>
+  <td><a href="http://download.opensuse.org/repositories/Openwsman/SLE_11_SP2/i586/libwsman-devel-2.3.7-88.5.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/SLE_11_SP2/x86_64/libwsman-devel-2.3.7-88.5.x86_64.rpm">x86_64</a></td>
+  <td><a href="http://download.opensuse.org/repositories/Openwsman/SLE_11_SP2/i586/openwsman-server-2.3.7-88.5.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/SLE_11_SP2/x86_64/openwsman-server-2.3.7-88.5.x86_64.rpm">x86_64</a></td>
+  <td><a href="http://download.opensuse.org/repositories/Openwsman/SLE_11_SP2/i586/openwsman-ruby-2.3.7-88.5.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/SLE_11_SP2/x86_64/openwsman-ruby-2.3.7-88.5.x86_64.rpm">x86_64</a></td>
+  <td><a href="http://download.opensuse.org/repositories/Openwsman/SLE_11_SP2/i586/openwsman-perl-2.3.7-88.5.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/SLE_11_SP2/x86_64/openwsman-perl-2.3.7-88.5.x86_64.rpm">x86_64</a></td>
+  <td><a href="http://download.opensuse.org/repositories/Openwsman/SLE_11_SP2/i586/openwsman-python-2.3.7-88.5.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/SLE_11_SP2/x86_64/openwsman-python-2.3.7-88.5.x86_64.rpm">x86_64</a></td>
+  <td><a href="http://download.opensuse.org/repositories/Openwsman/SLE_11_SP2/i586/openwsman-java-2.3.7-88.5.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/SLE_11_SP2/x86_64/openwsman-java-2.3.7-88.5.x86_64.rpm">x86_64</a></td>
+  <td><a href="http://download.opensuse.org/repositories/Openwsman/SLE_11_SP2/i586/wsmancli-2.3.0-41.3.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/SLE_11_SP2/x86_64/wsmancli-2.3.0-41.3.x86_64.rpm">x86_64</a></td>
+  <td><a href="http://download.opensuse.org/repositories/Openwsman/SLE_11_SP2/i586/wseventsink-0.0.3-4.1.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/SLE_11_SP2/x86_64/wseventsink-0.0.3-4.1.x86_64.rpm">x86_64</a></td></th>
+</tr>
+<tr><td colspan="9"><a href="http://download.opensuse.org/repositories/Openwsman/SLE_11_SP2">SUSE Linux Enterprise Server (SLES) 10</a></td></tr>
+<tr>
+  <td>
+  <td><a href="http://download.opensuse.org/repositories/Openwsman/SLE_10_SP4/i586/libwsman1-2.3.7-88.2.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/SLE_10_SP4/x86_64/libwsman1-2.3.7-88.2.x86_64.rpm">x86_64</a></td>
+  <td><a href="http://download.opensuse.org/repositories/Openwsman/SLE_10_SP4/i586/libwsman-devel-2.3.7-88.2.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/SLE_10_SP4/x86_64/libwsman-devel-2.3.7-88.2.x86_64.rpm">x86_64</a></td>
+  <td><a href="http://download.opensuse.org/repositories/Openwsman/SLE_10_SP4/i586/openwsman-server-2.3.7-88.2.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/SLE_10_SP4/x86_64/openwsman-server-2.3.7-88.2.x86_64.rpm">x86_64</a></td>
+  <td><a href="http://download.opensuse.org/repositories/Openwsman/SLE_10_SP4/i586/openwsman-ruby-2.3.7-88.2.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/SLE_10_SP4/x86_64/openwsman-ruby-2.3.7-88.2.x86_64.rpm">x86_64</a></td>
+  <td><a href="http://download.opensuse.org/repositories/Openwsman/SLE_10_SP4/i586/openwsman-perl-2.3.7-88.2.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/SLE_10_SP4/x86_64/openwsman-perl-2.3.7-88.2.x86_64.rpm">x86_64</a></td>
+  <td><a href="http://download.opensuse.org/repositories/Openwsman/SLE_10_SP4/i586/openwsman-python-2.3.7-88.2.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/SLE_10_SP4/x86_64/openwsman-python-2.3.7-88.2.x86_64.rpm">x86_64</a></td>
+  <td><a href="http://download.opensuse.org/repositories/Openwsman/SLE_10_SP4/i586/openwsman-java-2.3.7-88.2.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/SLE_10_SP4/x86_64/openwsman-java-2.3.7-88.2.x86_64.rpm">x86_64</a></td>
+  <td><a href="http://download.opensuse.org/repositories/Openwsman/SLE_10_SP4/i586/wsmancli-2.3.0-41.2.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/SLE_10_SP4/x86_64/wsmancli-2.3.0-41.2.x86_64.rpm">x86_64</a></td>
+  <td><a href="http://download.opensuse.org/repositories/Openwsman/SLE_10_SP4/i586/wseventsink-0.0.3-4.34.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/SLE_10_SP4/x86_64/wseventsink-0.0.3-4.34.x86_64.rpm">x86_64</a></td></th>
+</tr>
+<tr><td colspan="9"><a href="http://download.opensuse.org/repositories/Openwsman/Fedora_18">Fedora 18</a></td></tr>
+<tr>
+  <td>
+  <td><a href="http://download.opensuse.org/repositories/Openwsman/Fedora_18/i586/libwsman1-2.3.7-88.4.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/Fedora_18/x86_64/libwsman1-2.3.7-88.4.x86_64.rpm">x86_64</a></td>
+  <td><a href="http://download.opensuse.org/repositories/Openwsman/Fedora_18/i586/libwsman-devel-2.3.7-88.4.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/Fedora_18/x86_64/libwsman-devel-2.3.7-88.4.x86_64.rpm">x86_64</a></td>
+  <td><a href="http://download.opensuse.org/repositories/Openwsman/Fedora_18/i586/openwsman-server-2.3.7-88.4.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/Fedora_18/x86_64/openwsman-server-2.3.7-88.4.x86_64.rpm">x86_64</a></td>
+  <td><a href="http://download.opensuse.org/repositories/Openwsman/Fedora_18/i586/openwsman-ruby-2.3.7-88.4.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/Fedora_18/x86_64/openwsman-ruby-2.3.7-88.4.x86_64.rpm">x86_64</a></td>
+  <td><a href="http://download.opensuse.org/repositories/Openwsman/Fedora_18/i586/openwsman-perl-2.3.7-88.4.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/Fedora_18/x86_64/openwsman-perl-2.3.7-88.4.x86_64.rpm">x86_64</a></td>
+  <td><a href="http://download.opensuse.org/repositories/Openwsman/Fedora_18/i586/openwsman-python-2.3.7-88.4.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/Fedora_18/x86_64/openwsman-python-2.3.7-88.4.x86_64.rpm">x86_64</a></td>
+  <td><a href="http://download.opensuse.org/repositories/Openwsman/Fedora_18/i586/openwsman-java-2.3.7-88.4.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/Fedora_18/x86_64/openwsman-java-2.3.7-88.4.x86_64.rpm">x86_64</a></td>
+  <td><a href="http://download.opensuse.org/repositories/Openwsman/Fedora_18/i586/wsmancli-2.3.0-41.2.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/Fedora_18/x86_64/wsmancli-2.3.0-41.2.x86_64.rpm">x86_64</a></td>
+  <td><a href="http://download.opensuse.org/repositories/Openwsman/Fedora_18/i586/wseventsink-0.0.3-4.7.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/Fedora_18/x86_64/wseventsink-0.0.3-4.7.x86_64.rpm">x86_64</a></td></th>
+</tr>
+<tr><td colspan="9"><a href="http://download.opensuse.org/repositories/Openwsman/Fedora_17">Fedora 17</a></td></tr>
+<tr>
+  <td>
+  <td><a href="http://download.opensuse.org/repositories/Openwsman/Fedora_17/i586/libwsman1-2.3.7-88.5.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/Fedora_17/x86_64/libwsman1-2.3.7-88.5.x86_64.rpm">x86_64</a></td>
+  <td><a href="http://download.opensuse.org/repositories/Openwsman/Fedora_17/i586/libwsman-devel-2.3.7-88.5.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/Fedora_17/x86_64/libwsman-devel-2.3.7-88.5.x86_64.rpm">x86_64</a></td>
+  <td><a href="http://download.opensuse.org/repositories/Openwsman/Fedora_17/i586/openwsman-server-2.3.7-88.5.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/Fedora_17/x86_64/openwsman-server-2.3.7-88.5.x86_64.rpm">x86_64</a></td>
+  <td><a href="http://download.opensuse.org/repositories/Openwsman/Fedora_17/i586/openwsman-ruby-2.3.7-88.5.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/Fedora_17/x86_64/openwsman-ruby-2.3.7-88.5.x86_64.rpm">x86_64</a></td>
+  <td><a href="http://download.opensuse.org/repositories/Openwsman/Fedora_17/i586/openwsman-perl-2.3.7-88.5.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/Fedora_17/x86_64/openwsman-perl-2.3.7-88.5.x86_64.rpm">x86_64</a></td>
+  <td><a href="http://download.opensuse.org/repositories/Openwsman/Fedora_17/i586/openwsman-python-2.3.7-88.5.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/Fedora_17/x86_64/openwsman-python-2.3.7-88.5.x86_64.rpm">x86_64</a></td>
+  <td><a href="http://download.opensuse.org/repositories/Openwsman/Fedora_17/i586/openwsman-java-2.3.7-88.5.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/Fedora_17/x86_64/openwsman-java-2.3.7-88.5.x86_64.rpm">x86_64</a></td>
+  <td><a href="http://download.opensuse.org/repositories/Openwsman/Fedora_17/i586/wsmancli-2.3.0-41.3.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/Fedora_17/x86_64/wsmancli-2.3.0-41.3.x86_64.rpm">x86_64</a></td>
+  <td><a href="http://download.opensuse.org/repositories/Openwsman/Fedora_17/i586/wseventsink-0.0.3-4.31.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/Fedora_17/x86_64/wseventsink-0.0.3-4.31.x86_64.rpm">x86_64</a></td></th>
+</tr>
+<tr><td colspan="9"><a href="http://download.opensuse.org/repositories/Openwsman/RedHat_RHEL-6">RHEL 6</a></td></tr>
+<tr>
+  <td>
+  <td><a href="http://download.opensuse.org/repositories/Openwsman/RedHat_RHEL-6/i586/libwsman1-2.3.7-81.3.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/RedHat_RHEL-6/x86_64/libwsman1-2.3.7-81.3.x86_64.rpm">x86_64</a></td>
+  <td><a href="http://download.opensuse.org/repositories/Openwsman/RedHat_RHEL-6/i586/libwsman-devel-2.3.7-81.3.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/RedHat_RHEL-6/x86_64/libwsman-devel-2.3.7-81.3.x86_64.rpm">x86_64</a></td>
+  <td><a href="http://download.opensuse.org/repositories/Openwsman/RedHat_RHEL-6/i586/openwsman-server-2.3.7-81.3.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/RedHat_RHEL-6/x86_64/openwsman-server-2.3.7-81.3.x86_64.rpm">x86_64</a></td>
+  <td><a href="http://download.opensuse.org/repositories/Openwsman/RedHat_RHEL-6/i586/openwsman-ruby-2.3.7-81.3.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/RedHat_RHEL-6/x86_64/openwsman-ruby-2.3.7-81.3.x86_64.rpm">x86_64</a></td>
+  <td><a href="http://download.opensuse.org/repositories/Openwsman/RedHat_RHEL-6/i586/openwsman-perl-2.3.7-81.3.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/RedHat_RHEL-6/x86_64/openwsman-perl-2.3.7-81.3.x86_64.rpm">x86_64</a></td>
+  <td><a href="http://download.opensuse.org/repositories/Openwsman/RedHat_RHEL-6/i586/openwsman-python-2.3.7-81.3.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/RedHat_RHEL-6/x86_64/openwsman-python-2.3.7-81.3.x86_64.rpm">x86_64</a></td>
+  <td><a href="http://download.opensuse.org/repositories/Openwsman/RedHat_RHEL-6/i586/openwsman-java-2.3.7-81.3.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/RedHat_RHEL-6/x86_64/openwsman-java-2.3.7-81.3.x86_64.rpm">x86_64</a></td>
+  <td><a href="http://download.opensuse.org/repositories/Openwsman/RedHat_RHEL-6/i586/wsmancli-2.3.0-41.1.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/RedHat_RHEL-6/x86_64/wsmancli-2.3.0-41.1.x86_64.rpm">x86_64</a></td>
+  <td><a href="http://download.opensuse.org/repositories/Openwsman/RedHat_RHEL-6/i586/wseventsink-0.0.3-4.16.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/RedHat_RHEL-6/x86_64/wseventsink-0.0.3-4.16.x86_64.rpm">x86_64</a></td></th>
+</tr>
+<tr><td colspan="9"><a href="http://download.opensuse.org/repositories/Openwsman/RedHat_RHEL-5">RHEL 5</a></td></tr>
+<tr>
+  <td>
+  <td><a href="http://download.opensuse.org/repositories/Openwsman/RedHat_RHEL-5/i586/libwsman1-2.3.7-88.5.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/RedHat_RHEL-5/x86_64/libwsman1-2.3.7-88.5.x86_64.rpm">x86_64</a></td>
+  <td><a href="http://download.opensuse.org/repositories/Openwsman/RedHat_RHEL-5/i586/libwsman-devel-2.3.7-88.5.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/RedHat_RHEL-5/x86_64/libwsman-devel-2.3.7-88.5.x86_64.rpm">x86_64</a></td>
+  <td><a href="http://download.opensuse.org/repositories/Openwsman/RedHat_RHEL-5/i586/openwsman-server-2.3.7-88.5.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/RedHat_RHEL-5/x86_64/openwsman-server-2.3.7-88.5.x86_64.rpm">x86_64</a></td>
+  <td><a href="http://download.opensuse.org/repositories/Openwsman/RedHat_RHEL-5/i586/openwsman-ruby-2.3.7-88.5.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/RedHat_RHEL-5/x86_64/openwsman-ruby-2.3.7-88.5.x86_64.rpm">x86_64</a></td>
+  <td><a href="http://download.opensuse.org/repositories/Openwsman/RedHat_RHEL-5/i586/openwsman-perl-2.3.7-88.5.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/RedHat_RHEL-5/x86_64/openwsman-perl-2.3.7-88.5.x86_64.rpm">x86_64</a></td>
+  <td><a href="http://download.opensuse.org/repositories/Openwsman/RedHat_RHEL-5/i586/openwsman-python-2.3.7-88.5.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/RedHat_RHEL-5/x86_64/openwsman-python-2.3.7-88.5.x86_64.rpm">x86_64</a></td>
+  <td><a href="http://download.opensuse.org/repositories/Openwsman/RedHat_RHEL-5/i586/openwsman-java-2.3.7-88.5.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/RedHat_RHEL-5/x86_64/openwsman-java-2.3.7-88.5.x86_64.rpm">x86_64</a></td>
+  <td><a href="http://download.opensuse.org/repositories/Openwsman/RedHat_RHEL-5/i586/wsmancli-2.3.0-41.3.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/RedHat_RHEL-5/x86_64/wsmancli-2.3.0-41.3.x86_64.rpm">x86_64</a></td>
+  <td><a href="http://download.opensuse.org/repositories/Openwsman/RedHat_RHEL-5/i586/wseventsink-0.0.3-4.15.i586.rpm">x86</a>&nbsp;&nbsp;<a href="http://download.opensuse.org/repositories/Openwsman/RedHat_RHEL-5/x86_64/wseventsink-0.0.3-4.15.x86_64.rpm">x86_64</a></td></th>
+</tr>
 </table>
 
-### SUSE Linux Enterprise Server (SLES)
-
-<tr>
-  <td><a href="http://download.opensuse.org/repositories/Openwsman/openSUSE_12.2">12.2</a></td>
-  <td><a href="">libwsman1</a></td>
-  <td><a href="">libwsman-devel</a></td>
-  <td><a href="">openwsman-server</a></td>
-  <td><a href="">openwsman-ruby</a></td>
-  <td><a href="">openwsman-perl</a></td>
-  <td><a href="">openwsman-python</a></td>
-  <td><a href="">openwsman-java</a></td>
-  <td><a href="">wsmancli</a></td>
-  <td><a href="">wseventsink</a></td></th>
-</tr>
-<tr>
-  <td><a href="http://download.opensuse.org/repositories/Openwsman/openSUSE_12.2">12.2</a></td>
-  <td><a href="">libwsman1</a></td>
-  <td><a href="">libwsman-devel</a></td>
-  <td><a href="">openwsman-server</a></td>
-  <td><a href="">openwsman-ruby</a></td>
-  <td><a href="">openwsman-perl</a></td>
-  <td><a href="">openwsman-python</a></td>
-  <td><a href="">openwsman-java</a></td>
-  <td><a href="">wsmancli</a></td>
-  <td><a href="">wseventsink</a></td></th>
-</tr>
-### Fedora
-
-### Redhat (RHEL)
-
-### CentOS
-
-### Ubuntu
-
-### Debian
