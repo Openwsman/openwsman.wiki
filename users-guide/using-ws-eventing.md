@@ -2,7 +2,7 @@
 
 ## Introduction
 
-This HOWTO was to create a demo for [[MDC|http://mandevcon.com]], see the slides for more information.
+This HOWTO was to create a demo for [[MDC|http://mandevcon.com]], see [these slides](presentations/MDCEventing.pdf) for more information.
 
 ## Configure indication provider setting in CIMOM
 
