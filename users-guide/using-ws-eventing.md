@@ -51,7 +51,7 @@ and port is 80.
 
 Run command:
 
-    wsman subscribe http://schemas.dmtf.org/wbem/wscim/1/* -x "SELECT * FROM CIM_ProcessIndication" -D "http://schemas.microsoft.com/wbem/wsman/1/WQL" -Z http://127.0.0.1:80/eventsink  --namespace#root/interop -r 600 -H 2 -u wsmantest -p wsmantest -h localhost -G push –R
+    wsman subscribe http://schemas.dmtf.org/wbem/wscim/1/* -x "SELECT * FROM CIM_ProcessIndication" -D "http://schemas.microsoft.com/wbem/wsman/1/WQL" -Z http://127.0.0.1:80/eventsink  --namespace=root/interop -r 600 -H 2 -u wsmantest -p wsmantest -h localhost -G push –R
 
 We will see incoming events from wseventsink. If there is no real
 event from indication provider, heartbeat events will be sent every 2
@@ -61,7 +61,7 @@ seconds.
 
 Run command:
 
-    wsman subscribe http://schemas.dmtf.org/wbem/wscim/1/* -x "SELECT * FROM CIM_ProcessIndication" -D "http://schemas.microsoft.com/wbem/wsman/1/WQL"; -Z http://127.0.0.1:80/eventsink  --namespace#root/interop -r 600 -H 2 -u wsmantest -p wsmantest -h localhost -G pushwithack –R
+    wsman subscribe http://schemas.dmtf.org/wbem/wscim/1/* -x "SELECT * FROM CIM_ProcessIndication" -D "http://schemas.microsoft.com/wbem/wsman/1/WQL"; -Z http://127.0.0.1:80/eventsink  --namespace=root/interop -r 600 -H 2 -u wsmantest -p wsmantest -h localhost -G pushwithack –R
 
 We will see incoming real events and heartbeats from wseventsink. This
 delivery mode demands acknowledgement from event sink. If wseventsink
