@@ -51,7 +51,16 @@ and port is 80.
 
 Run command:
 
-    wsman subscribe http://schemas.dmtf.org/wbem/wscim/1/* -x "SELECT * FROM CIM_ProcessIndication" -D "http://schemas.microsoft.com/wbem/wsman/1/WQL" -Z http://127.0.0.1:80/eventsink  --namespace=root/interop -r 600 -H 2 -u wsmantest -p wsmantest -h localhost -G push –R
+    wsman subscribe http://schemas.dmtf.org/wbem/wscim/1/* \
+    -x "SELECT * FROM CIM_ProcessIndication" \
+    -D "http://schemas.microsoft.com/wbem/wsman/1/WQL" \
+    -Z http://127.0.0.1:80/eventsink  \
+    --namespace=root/interop \
+    -r 600 \
+    -H 2 \
+    -h localhost -u wsmantest -p wsmantest \
+    -G push \
+    –R
 
 We will see incoming events from wseventsink. If there is no real
 event from indication provider, heartbeat events will be sent every 2
@@ -61,7 +70,16 @@ seconds.
 
 Run command:
 
-    wsman subscribe http://schemas.dmtf.org/wbem/wscim/1/* -x "SELECT * FROM CIM_ProcessIndication" -D "http://schemas.microsoft.com/wbem/wsman/1/WQL"; -Z http://127.0.0.1:80/eventsink  --namespace=root/interop -r 600 -H 2 -u wsmantest -p wsmantest -h localhost -G pushwithack –R
+    wsman subscribe http://schemas.dmtf.org/wbem/wscim/1/* \
+    -x "SELECT * FROM CIM_ProcessIndication" \
+    -D "http://schemas.microsoft.com/wbem/wsman/1/WQL" \
+    -Z http://127.0.0.1:80/eventsink \
+    --namespace=root/interop \
+    -r 600 \
+    -H 2 \
+    -h localhost -u wsmantest -p wsmantest \
+    -G pushwithack \
+    –R
 
 We will see incoming real events and heartbeats from wseventsink. This
 delivery mode demands acknowledgement from event sink. If wseventsink
@@ -72,7 +90,16 @@ cannot receive acknowledgment.
 
 Run command:
 
-    wsman subscribe http://schemas.dmtf.org/wbem/wscim/1/* -x "SELECT * FROM CIM_ProcessIndication" -D "http://schemas.microsoft.com/wbem/wsman/1/WQL" –Z http://127.0.0.1:80/eventsink  --namespace=root/interop -r 600 -H 2 -u wsmantest -p wsmantest -h localhost -G events –R
+    wsman subscribe http://schemas.dmtf.org/wbem/wscim/1/* \
+    -x "SELECT * FROM CIM_ProcessIndication" \
+    -D "http://schemas.microsoft.com/wbem/wsman/1/WQL" \
+    –Z http://127.0.0.1:80/eventsink \
+    --namespace=root/interop \
+    -r 600 \
+    -H 2 \
+    -h localhost -u wsmantest -p wsmantest \
+    -G events \
+    –R
 
 This delivery mode provides a way to deliver multiple events in a
 single SOAP event message. It also needs acknowledgement from event
@@ -81,7 +108,15 @@ acknowledgment of an event.
 
 ### Pull delivery mode
 
-    wsman subscribe http://schemas.dmtf.org/wbem/wscim/1/* -x "SELECT * FROM CIM_ProcessIndication" -D "http://schemas.microsoft.com/wbem/wsman/1/WQL" -Z http://127.0.0.1:80/eventsink  --namespace=root/interop -r 600 -u wsmantest -p wsmantest -h localhost -G pull –R
+    wsman subscribe http://schemas.dmtf.org/wbem/wscim/1/* \
+    -x "SELECT * FROM CIM_ProcessIndication" \
+    -D "http://schemas.microsoft.com/wbem/wsman/1/WQL" \
+    -Z http://127.0.0.1:80/eventsink \
+    --namespace=root/interop \
+    -r 600 \
+    -h localhost -u wsmantest -p wsmantest \
+    -G pull \
+    –R
 
 This delivery mode borrows the wsen:Pull message to retrieve events
 from the logical queue. If the returned subscription response is like
@@ -110,7 +145,9 @@ the following:
 
 Then, corresponding command to pull events is shown below:
 
-    wsman pull <a href="http://schemas.dmtf.org/wbem/wscim/1/*" title="http://schemas.dmtf.org/wbem/wscim/1/*">http://schemas.dmtf.org/wbem/wscim/1/*</a> -U uuid:26dca9cb-3ec7-1ec7-8002-6ae2ccb7d000 -u wsmantest -p wsmantest -h localhost
+    wsman pull "http://schemas.dmtf.org/wbem/wscim/1/*" \
+    -U uuid:26dca9cb-3ec7-1ec7-8002-6ae2ccb7d000 \
+    -h localhost -u wsmantest -p wsmantest
 
 If there is an event in the queue, the response will be like the following:
 
@@ -162,13 +199,17 @@ If there is no event in the queue, the response will be like:
 
 If the returned subscription Identifier is `uuid: 26dca9cb-3ec7-1ec7-8002-6ae2ccb7d000`, renew this subscription to 200 seconds.
 
-    wsman renew -i uuid: 26dca9cb-3ec7-1ec7-8002-6ae2ccb7d000 -r 200 -u wsmantest -p wsmantest -h localhost
+    wsman renew -i uuid:26dca9cb-3ec7-1ec7-8002-6ae2ccb7d000 \
+    -r 200 \
+    -h localhost -u wsmantest -p wsmantest
 
 ## Unsubscribe a subscription
 
 If the returned subscription Identifier is `uuid: 26dca9cb-3ec7-1ec7-8002-6ae2ccb7d000`, renew this subscription to 200 seconds.
 
-    wsman unsubscribe -i uuid:569f6af6-3ec7-1ec7-8002-6ae2ccb7d000 --namespace=root/interop -u wsmantest -p wsmantest -h localhost
+    wsman unsubscribe -i uuid:569f6af6-3ec7-1ec7-8002-6ae2ccb7d000 \
+    --namespace=root/interop \
+    -h localhost -u wsmantest -p wsmantest
 
 ## Demonstrate that a subscription is terminated if there is no acknowledgment from event sink.
 
