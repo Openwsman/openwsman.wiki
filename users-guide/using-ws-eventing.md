@@ -47,7 +47,7 @@ and port is 80.
 
 ## Run wsmancli to subscribe
 
-### Push delivery mode, 2 seconds heartbeat and 3600 seconds expiration
+### Push delivery mode, 2 seconds heartbeat and 600 seconds expiration
 
 Run command:
 
