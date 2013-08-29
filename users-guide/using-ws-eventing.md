@@ -74,7 +74,7 @@ Run command:
     -x "SELECT * FROM CIM_ProcessIndication" \
     -D "http://schemas.microsoft.com/wbem/wsman/1/WQL" \
     -Z http://127.0.0.1:80/eventsink \
-    --namespace=root/interop \
+    --namespace=root/cimv2 \
     -r 600 \
     -H 2 \
     -h localhost -u wsmantest -p wsmantest \
@@ -94,7 +94,7 @@ Run command:
     -x "SELECT * FROM CIM_ProcessIndication" \
     -D "http://schemas.microsoft.com/wbem/wsman/1/WQL" \
     –Z http://127.0.0.1:80/eventsink \
-    --namespace=root/interop \
+    --namespace=root/cimv2 \
     -r 600 \
     -H 2 \
     -h localhost -u wsmantest -p wsmantest \
@@ -112,7 +112,7 @@ acknowledgment of an event.
     -x "SELECT * FROM CIM_ProcessIndication" \
     -D "http://schemas.microsoft.com/wbem/wsman/1/WQL" \
     -Z http://127.0.0.1:80/eventsink \
-    --namespace=root/interop \
+    --namespace=root/cimv2 \
     -r 600 \
     -h localhost -u wsmantest -p wsmantest \
     -G pull \
