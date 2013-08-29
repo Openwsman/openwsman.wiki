@@ -58,7 +58,7 @@ Run command:
     --namespace=root/cimv2 \
     -r 600 \
     -H 2 \
-    -h localhost -u wsmantest -p wsmantest \
+    -h localhost -u wsman -p secret \
     -G push \
     –R
 
@@ -77,7 +77,7 @@ Run command:
     --namespace=root/cimv2 \
     -r 600 \
     -H 2 \
-    -h localhost -u wsmantest -p wsmantest \
+    -h localhost -u wsman -p secret \
     -G pushwithack \
     –R
 
@@ -97,7 +97,7 @@ Run command:
     --namespace=root/cimv2 \
     -r 600 \
     -H 2 \
-    -h localhost -u wsmantest -p wsmantest \
+    -h localhost -u wsman -p secret \
     -G events \
     –R
 
@@ -114,7 +114,7 @@ acknowledgment of an event.
     -Z http://127.0.0.1:80/eventsink \
     --namespace=root/cimv2 \
     -r 600 \
-    -h localhost -u wsmantest -p wsmantest \
+    -h localhost -u wsman -p secret \
     -G pull \
     –R
 
@@ -201,15 +201,14 @@ If the returned subscription Identifier is `uuid: 26dca9cb-3ec7-1ec7-8002-6ae2cc
 
     wsman renew -i uuid:26dca9cb-3ec7-1ec7-8002-6ae2ccb7d000 \
     -r 200 \
-    -h localhost -u wsmantest -p wsmantest
+    -h localhost -u wsman -p secret
 
 ## Unsubscribe a subscription
 
 If the returned subscription Identifier is `uuid: 26dca9cb-3ec7-1ec7-8002-6ae2ccb7d000`, renew this subscription to 200 seconds.
 
     wsman unsubscribe -i uuid:569f6af6-3ec7-1ec7-8002-6ae2ccb7d000 \
-    --namespace=root/interop \
-    -h localhost -u wsmantest -p wsmantest
+    -h localhost -u wsman -p secret
 
 ## Demonstrate that a subscription is terminated if there is no acknowledgment from event sink.
 
