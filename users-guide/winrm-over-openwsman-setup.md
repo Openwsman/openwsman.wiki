@@ -27,6 +27,13 @@ Note: Replace the 192.168.1.100 with the host address of the server hosting the 
 </pre>
 (see [here](http://social.technet.microsoft.com/Forums/hu/winserverpowershell/thread/977381ef-dc7a-4e4a-8457-323ed4c32639) for a discussion)
 
+Another way of setting winrm configuration values is via PowerShell (as an elevated process) and run
+<pre>
+    cd WSMan:\localhost\Client
+    set-item .\allowunencrypted $true
+    cd WSMan:\localhost\Client\Auth
+    set-item .\basic $true
+</pre>
 ## WinRM Service Configuration
 
 * Run the following “winrm” commands in the command prompt window to enable WinRM firewall exception:
