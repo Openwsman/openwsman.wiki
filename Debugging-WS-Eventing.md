@@ -54,7 +54,11 @@ The filter can be checked with
 
 and will appear as
 
-    localhost:5988/root/interop:CIM_IndicationFilter.creationclassname="CIM_IndicationFilter",name="7ab9ac70-e589-1589-812f-3da9f9201300",systemcreationclassname="CIM_ComputerSystem",systemname="localhost.localdomain"
+    localhost:5988/root/interop:CIM_IndicationFilter
+      creationclassname="CIM_IndicationFilter"
+      name="7ab9ac70-e589-1589-812f-3da9f9201300"
+      systemcreationclassname="CIM_ComputerSystem"
+      systemname="localhost.localdomain"
 
 The handler can be checked with
 
@@ -62,7 +66,11 @@ The handler can be checked with
 
 and will appear as
 
-    localhost:5988/root/interop:CIM_IndicationHandlerCIMXML.creationclassname="CIM_IndicationHandlerCIMXML",name="7ab9ac70-e589-1589-812f-3da9f9201300",systemcreationclassname="CIM_ComputerSystem",systemname="localhost.localdomain"
+    localhost:5988/root/interop:CIM_IndicationHandlerCIMXML
+      creationclassname="CIM_IndicationHandlerCIMXML"
+      name="7ab9ac70-e589-1589-812f-3da9f9201300"
+      systemcreationclassname="CIM_ComputerSystem"
+      systemname="localhost.localdomain"
 
 The subscription can be checked with
 
@@ -70,7 +78,17 @@ The subscription can be checked with
 
 and will appear as
 
-    localhost:5988/root/interop:CIM_IndicationSubscription.filter=root/interop:cim_indicationfilter.creationclassname="CIM_IndicationFilter",name="7ab9ac70-e589-1589-812f-3da9f9201300",systemcreationclassname="CIM_ComputerSystem",systemname="localhost.localdomain",handler=root/interop:cim_indicationhandlercimxml.creationclassname="CIM_IndicationHandlerCIMXML",name="7ab9ac70-e589-1589-812f-3da9f9201300",systemcreationclassname="CIM_ComputerSystem",systemname="localhost.localdomain"
+    localhost:5988/root/interop:CIM_IndicationSubscription
+      filter=root/interop:cim_indicationfilter
+        creationclassname="CIM_IndicationFilter"
+        name="7ab9ac70-e589-1589-812f-3da9f9201300"
+        systemcreationclassname="CIM_ComputerSystem"
+        systemname="localhost.localdomain"
+      handler=root/interop:cim_indicationhandlercimxml
+        creationclassname="CIM_IndicationHandlerCIMXML"
+        name="7ab9ac70-e589-1589-812f-3da9f9201300"
+        systemcreationclassname="CIM_ComputerSystem"
+        systemname="localhost.localdomain"
 
 Note that filter, handler, and subscription will appear in the <tt>root/interop</tt> namespace, while the indication class (the one we SELECT in the filter expression) is in the <tt>root/cimv2</tt> (see <tt>--namespace</tt> parameter to wsman) namespace:
 
@@ -181,7 +199,7 @@ and properties
 
     OnFatalErrorPolicy: 2
     SubscriptionState: 2
-    SubscriptionDuration: <datetime, if expiry value given
+    SubscriptionDuration: <datetime, if expiry value given>
     RepeatNotificationPolicy: 2
     
 The full instance for the example given above is:
