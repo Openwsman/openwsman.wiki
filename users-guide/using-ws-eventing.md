@@ -66,6 +66,8 @@ We will see incoming events from wseventsink. If there is no real
 event from indication provider, heartbeat events will be sent every 2
 seconds.
 
+If this command fails for any reason, please see [[Debugging WS-Eventing]] for help.
+
 ### PushWithAck delivery mode
 
 Run command:
