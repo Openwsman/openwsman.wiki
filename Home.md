@@ -20,6 +20,6 @@ href="mailto:kkaempf@suse.com">Klaus K&auml;mpf</a> from
 * [[Openwsman Command-Line Client]]
 * [[WinRM over OpenWSMAN Setup]]
 * [[Openwsman client API]]
-* [[Openwsman client bindings]]
+* [[Openwsman client bindings|http://turing.suse.de/~kkaempf/openwsman/]]
 * [[Using WS-Eventing]]
 * [[Appendices]]
