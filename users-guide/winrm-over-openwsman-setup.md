@@ -19,7 +19,7 @@ accessed by OpenWSMAN, e.g. the [[openwsman command line client]]
 </pre>
 
 * Additionaly, security needs to be untightened bu enabling Basic
-Authentication and enabling encrypted communication (required for testing only):
+Authentication and enabling unencrypted communication (required for testing only):
 <pre>
     winrm set winrm/config/service/auth @{Basic="true"} 
 
