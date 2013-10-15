@@ -13,22 +13,23 @@ service](https://build.opensuse.org/package/show/Openwsman/wsmancli)
 
 ## Usage
 
-<pre>
-  wsman [Option...] <action> <Resource Uri>
-</pre>
+    wsman [Option...] <action> <Resource Uri>
+
 ### Help Options
-<pre>
-  -?, --help
-  --help-all			Show help options
-  --help-enumeration		Enumeration Options
-  --help-tests			Test Cases
-  --help-cim			CIM Options
-  --help-flags			Request Flags
-  --help-event			Subscription Options
-<//pre>
+
+<table>
+<tr><td>-?, --help</td><td></td></tr>
+<tr><td>--help-all</td><td>Show help options</td></tr>
+<tr><td>--help-enumeration</td><td>Enumeration Options</td></tr>
+<tr><td>--help-tests</td><td>Test Cases</td></tr>
+<tr><td>--help-cim</td><td>CIM Options</td></tr>
+<tr><td>--help-flags</td><td>Request Flags</td></tr>
+<tr><td>--help-event</td><td>Subscription Options</td></tr>
+</table>
 
 ### Application Options
-<pre>
+
+<table>
   -q, --version				Display application version
   -d, --debug=1-6			Set the verbosity of debugging output.
   -j, --encoding			Set request message encoding
@@ -52,7 +53,7 @@ service](https://build.opensuse.org/package/show/Openwsman/wsmancli)
   -V, --noverifypeer			Not to verify peer certificate
   -v, --noverifyhost			Not to verify hostname
   -I, --transport-timeout=<time in sec>	Transport timeout in seconds
-</pre>
+</table>
 
 ### Identify
 
