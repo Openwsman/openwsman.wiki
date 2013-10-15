@@ -33,26 +33,26 @@ service](https://build.opensuse.org/package/show/Openwsman/wsmancli)
 <tr><td>-q, --version</td><td></td><td>Display application version</td></tr>
 <tr><td>-d, --debug=1-6</td><td>Set the verbosity of debugging output.</td></tr>
 <tr><td>-j, --encoding</td><td>Set request message encoding</td></tr>
-<tr><td>-c, --cacert=&gt;filename&lt;</td><td>Certificate file to verify the peer</td></tr>
-<tr><td>-A, --cert=&gt;filename&lt;</td><td>Certificate file. The certificate must be in PEM format.</td></tr>
-<tr><td>-K, --sslkey=&gt;key&lt;</td><td>SSL Key.</td></tr>
-<tr><td>-u, --username=&gt;username&lt;</td><td>User name</td></tr>
-<tr><td>-g, --path=&gt;path&lt;</td><td>Service Path (default: 'wsman')</td></tr>
-<tr><td>-J, --input=&gt;filename&lt;</td><td>File with resource for Create and Put operations in XML, can be a SOAP envelope</td></tr>
-<tr><td>-p, --password=&gt;password&lt;</td><td>User Password</td></tr>
-<tr><td>-h, --hostname=&gt;hostname&lt;</td><td>Host name</td></tr>
-<tr><td>-b, --endpoint=&gt;url&lt;</td><td>End point</td></tr>
-<tr><td>-P, --port=&gt;port&lt;</td><td>Server Port</td></tr>
-<tr><td>-X, --proxy=&gt;proxy&lt;</td><td>Proxy name</td></tr>
-<tr><td>-Y, --proxyauth=&gt;proxyauth&lt;</td><td>Proxy user:pwd</td></tr>
-<tr><td>-y, --auth=&gt;basic|digest|gss&lt;</td><td>Authentication Method</td></tr>
-<tr><td>-a, --method=&gt;custom method&lt;</td><td>Method (Works only with 'invoke')</td></tr>
-<tr><td>-k, --prop=&gt;key=val&lt;</td><td>Properties with key value pairs (For 'put', 'invoke' and 'create')</td></tr>
-<tr><td>-C, --config-file=&gt;file&lt;</td><td>Alternate configuration file</td></tr>
-<tr><td>-O, --out-file=&gt;file&lt;</td><td>Write output to file</td></tr>
+<tr><td>-c, --cacert=&lt;filename&gt;</td><td>Certificate file to verify the peer</td></tr>
+<tr><td>-A, --cert=&lt;filename&gt;</td><td>Certificate file. The certificate must be in PEM format.</td></tr>
+<tr><td>-K, --sslkey=&lt;key&gt;</td><td>SSL Key.</td></tr>
+<tr><td>-u, --username=&lt;username&gt;</td><td>User name</td></tr>
+<tr><td>-g, --path=&lt;path&gt;</td><td>Service Path (default: 'wsman')</td></tr>
+<tr><td>-J, --input=&lt;filename&gt;</td><td>File with resource for Create and Put operations in XML, can be a SOAP envelope</td></tr>
+<tr><td>-p, --password=&lt;password&gt;</td><td>User Password</td></tr>
+<tr><td>-h, --hostname=&lt;hostname&gt;</td><td>Host name</td></tr>
+<tr><td>-b, --endpoint=&lt;url&gt;</td><td>End point</td></tr>
+<tr><td>-P, --port=&lt;port&gt;</td><td>Server Port</td></tr>
+<tr><td>-X, --proxy=&lt;proxy&gt;</td><td>Proxy name</td></tr>
+<tr><td>-Y, --proxyauth=&lt;proxyauth&gt;</td><td>Proxy user:pwd</td></tr>
+<tr><td>-y, --auth=&lt;basic|digest|gss&gt;</td><td>Authentication Method</td></tr>
+<tr><td>-a, --method=&lt;custom method&gt;</td><td>Method (Works only with 'invoke')</td></tr>
+<tr><td>-k, --prop=&lt;key=val&gt;</td><td>Properties with key value pairs (For 'put', 'invoke' and 'create')</td></tr>
+<tr><td>-C, --config-file=&lt;file&gt;</td><td>Alternate configuration file</td></tr>
+<tr><td>-O, --out-file=&lt;file&gt;</td><td>Write output to file</td></tr>
 <tr><td>-V, --noverifypeer</td><td>Not to verify peer certificate</td></tr>
 <tr><td>-v, --noverifyhost</td><td>Not to verify hostname</td></tr>
-<tr><td>-I, --transport-timeout=&gt;time in sec&lt;</td><td>Transport timeout in seconds</td></tr>
+<tr><td>-I, --transport-timeout=&lt;time in sec&gt;</td><td>Transport timeout in seconds</td></tr>
 </table>
 
 ### Identify
