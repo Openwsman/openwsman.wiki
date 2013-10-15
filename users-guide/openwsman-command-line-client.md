@@ -30,7 +30,7 @@ service](https://build.opensuse.org/package/show/Openwsman/wsmancli)
 ### Application Options
 
 <table>
-<tr><td>-q, --version</td><td></td><td>Display application version</td></tr>
+<tr><td>-q, --version</td><td>Display application version</td></tr>
 <tr><td>-d, --debug=1-6</td><td>Set the verbosity of debugging output.</td></tr>
 <tr><td>-j, --encoding</td><td>Set request message encoding</td></tr>
 <tr><td>-c, --cacert=&lt;filename&gt;</td><td>Certificate file to verify the peer</td></tr>
