@@ -2,7 +2,48 @@
 
 Windows Remote Management is one component of Windows Hardware Management features that manage server hardware locally and remotely.
 
+## WinRM Service Configuration
+
+The WinRM service configuration prepares a Windows client to be
+accessed by OpenWSMAN, e.g. the [[openwsman command line client]]
+
+* Install Microsoft Windows Vista, Windows 7 or higher.
+* Activate “Command Prompt” window with “Administrator privilege.”
+* Click through to Start/All Programs/Accessories
+* Right-click on Command Prompt
+* Click on Run as administrator
+* Press Continue button.
+* Run the following “winrm” commands in the command prompt window to enable WinRM firewall exception:
+<pre>
+    winrm quickconfig
+</pre>
+
+* Additionaly, security needs to be untightened bu enabling Basic
+Authentication and enabling encrypted communication (required for testing only):
+<pre>
+    winrm set winrm/config/service/auth @{Basic="true"} 
+
+    winrm set winrm/config/service @{AllowUnencrypted="true"}
+</pre>
+
+**Attn** the above winrm commands will fail in Windows Server 2012 (with PowerShell2), you need to put the @{...} in single quotes like
+<pre>
+    winrm set winrm/config/service/auth '@{Basic="true"}'
+</pre>
+(see [here](http://social.technet.microsoft.com/Forums/hu/winserverpowershell/thread/977381ef-dc7a-4e4a-8457-323ed4c32639) for a discussion)
+
+Another way of setting winrm configuration values is via PowerShell (as an elevated process) and run
+<pre>
+    cd WSMan:\localhost\Service
+    set-item .\allowunencrypted $true
+    cd WSMan:\localhost\Service\Auth
+    set-item .\basic $true
+</pre>
+
 ## WinRM Client Configuration
+
+The WinRM client configuration allows the <tt>winrm</tt> command line
+client on Windows to communicate with an OpenWSMAN service.
 
 * Install Microsoft Windows Vista, Windows 7 or higher.
 * Activate “Command Prompt” window with “Administrator privilege.”
@@ -34,25 +75,6 @@ Another way of setting winrm configuration values is via PowerShell (as an eleva
     cd WSMan:\localhost\Client\Auth
     set-item .\basic $true
 </pre>
-## WinRM Service Configuration
-
-* Run the following “winrm” commands in the command prompt window to enable WinRM firewall exception:
-<pre>
-    winrm quickconfig
-</pre>
-
-* Additionaly, security needs to be untightened bu enabling Basic Authentication and enabling encypred communication (required for testing only):
-<pre>
-    winrm set winrm/config/service/auth @{Basic="true"} 
-
-    winrm set winrm/config/service  @{AllowUnencrypted="true"}
-</pre>
-
-**Attn** the above winrm commands will fail in Windows Server 2012 (with PowerShell2), you need to put the @{...} in single quotes like
-<pre>
-    winrm set winrm/config/service/auth '@{Basic="true"}'
-</pre>
-(see [here](http://social.technet.microsoft.com/Forums/hu/winserverpowershell/thread/977381ef-dc7a-4e4a-8457-323ed4c32639) for a discussion)
 
 ## WinRM over Openwsman Test
 
