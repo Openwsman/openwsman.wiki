@@ -22,4 +22,3 @@ href="mailto:kkaempf@suse.com">Klaus K&auml;mpf</a> from
 * [[Openwsman client API]]
 * [[Openwsman client bindings|http://turing.suse.de/~kkaempf/openwsman/]]
 * [[Using WS-Eventing]]
-* [[Appendices]]
