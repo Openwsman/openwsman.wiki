@@ -17,6 +17,7 @@ href="mailto:kkaempf@suse.com">Klaus K&auml;mpf</a> from
 * [[Pre-built RPM packages]]
 * [[Installation]]
 * [[Configuration and Running Openwsman]]
+* [[Smoke Testing]]
 * [[Openwsman Command-Line Client]]
 * [[WinRM over OpenWSMAN Setup]]
 * [[Openwsman client API]]
