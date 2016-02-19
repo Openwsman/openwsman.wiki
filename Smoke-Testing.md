@@ -30,4 +30,28 @@ CIM is used to represent and manage elements in an IT environment. Think of phys
 
 ## Putting the pieces together
 
-Openwsman only provides WS-Management protocol capabilities. In order to serve CIM resources, it must talk to a cim-server (like [https://build.opensuse.org/package/show/systemsmanagement:wbem/sblim-sfcb sfcb] or [https://build.opensuse.org/package/show/systemsmanagement:wbem/tog-pegasus Pegasus])
+Openwsman only provides WS-Management protocol capabilities. In order to serve CIM resources, it must talk to a cim-server (like [sfcb](https://build.opensuse.org/package/show/systemsmanagement:wbem/sblim-sfcb) or [Pegasus](https://build.opensuse.org/package/show/systemsmanagement:wbem/tog-pegasus))
+
+A standard SUSE Linux Enterprise Server setup would look like this:
+
+![Openwsman protocol stack](https://raw.githubusercontent.com/wiki/Openwsman/openwsman/images/Openwsman%20Stack.png)
+
+_Providers_ for `sfcb` is any `*-cmpi-*` or `cmpi-*` package from [here](https://build.opensuse.org/project/show/systemsmanagement:wbem)
+
+## Testing the pieces
+
+### Required packages
+
+* openwsman-server - provides the `openwsmand` daemon
+* sblim-sfcb - provides the `sfcbd` daemon
+* sblim-cmpi-* packages, i.e. [sblim-cmpi-base](https://build.opensuse.org/package/show/systemsmanagement:wbem/sblim-cmpi-base)
+
+In theory, `openwsmand` and `sfcbd` could run on different systems. However, this has no practical relevance.
+
+
+For command line testing of both daemons, these packages should be installed
+
+* wsmancli - command line client to 'talk' WS-Management to `openwsmand`
+* wbemcli - command line client to 'talk' wbem-http (aka cimxml)
+
+### Configurations
