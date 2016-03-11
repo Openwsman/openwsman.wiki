@@ -77,7 +77,7 @@ This call will return an XML representation of the matching resoure(s).
 
 ## WSMAN - Windows / Linux Command Conversion
 
-[WSMAN - Windows / Linux Command Conversion](http://en.community.dell.com/techcenter/systems-management/w/wiki/4375.wsman-windows-linux-command-conversion.aspx)
+[WSMAN - Windows / Linux Command Conversion](http://en.community.dell.com/techcenter/systems-management/w/wiki/4375.wsman-windows-linux-command-conversion)
 
 ## Further links
 
