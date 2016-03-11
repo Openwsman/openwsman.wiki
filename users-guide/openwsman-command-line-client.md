@@ -83,4 +83,4 @@ This call will return an XML representation of the matching resoure(s).
 
 [Dell](http://www.dell.com) has put together a document about
 [Programmatic scripting with
-WSMAN](http://en.community.dell.com/techcenter/extras/m/white_papers/20097326/download.aspx&ei=d7xbUriGDM2k0AW8zYHgCQ&usg=AFQjCNF28G78x1dFIwk66YMVvaeWQSCA8w&sig2=KCDsb1XWOgbe1KSgxb1Z7A)
+WSMAN](http://en.community.dell.com/techcenter/extras/m/white_papers/20097326/download)
