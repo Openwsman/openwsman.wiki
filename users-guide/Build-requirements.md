@@ -1,5 +1,5 @@
 # Requirements
-test
+
 Most of the requirement are part of any modern Linux distribution and
 can be installed using the package installer that comes with your
 favorite Linux distribution. We recommend using recent Linux
