@@ -42,6 +42,20 @@ CMake has the nice property of building in a separate tree from the source. Just
     > make
     > sudo make install
 
+In case you get
+
+    > CMake Error at CMakeLists.txt:119 (MESSAGE):
+    >  Can only build for Python2 or Python3, but not both
+
+then you have (development files for) Python 2 and Python 3 installed in parallel.
+
+Then you need to explicitly choose the Python version by adding
+
+    >  -DBUILD_PYTHON=FALSE  -DBUILD_PYTHON3=TRUE
+
+to the `cmake` call. (Reverse the boolean values for Python 2. And make sure that `..` comes last :wink:)
+
+
 ## Building with GNU autotools (deprecated!)
 
 Creating the build environment with GNU autotools and 'configure' is deprecated and not actively maintained.
