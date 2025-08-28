@@ -1,5 +1,5 @@
 # WS-Eventing in Openwsman
-In an implementation or environment supporting WS-Eveneting there are
+In an implementation or environment supporting WS-Eventing there are
 three actors:
 
 * Subscriber,
@@ -11,7 +11,7 @@ operation contract, such as Subscribe. Event Source is responsible for
 controlling the information that Event
 Sinks are interested in. The event sink can be the receiving end and
 the initiator of a subscription, however it is also possible that the
-subscription comes from a seperate component.
+subscription comes from a separate component.
 
 The Event Source can consist of two parts: Subscription Manager and
 Notification Manager. Subscription manager is responsible for managing
